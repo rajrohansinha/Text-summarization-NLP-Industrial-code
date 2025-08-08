@@ -1,0 +1,54 @@
+# Core NLP and Transformers
+transformers
+transformers[sentencepiece]
+sentence-transformers
+datasets
+evaluate
+sacrebleu
+rouge_score
+
+# Compression and file handling
+py7zr
+python-box==6.0.2
+ensure==1.0.2
+
+# Data processing and ML
+pandas
+numpy
+scikit-learn
+joblib
+textstat
+regex
+tqdm
+matplotlib
+
+# NLP tools
+nltk
+spacy
+langdetect
+beautifulsoup4
+lxml
+
+# FastAPI stack (compatible with Pydantic v2)
+fastapi>=0.110.0
+uvicorn>=0.22.0
+Jinja2==3.1.2
+flask
+gunicorn
+
+# AWS and cloud integration
+boto3
+mypy-boto3-s3
+
+# Notebook and dev tools
+notebook
+PyYAML
+
+# Torch (unversioned for flexibility, can be pinned if needed)
+torch
+
+# Compatibility fix for LangChain and related packages
+pydantic>=2.7.4,<3.0.0
+
+# Editable install for local package
+-e .

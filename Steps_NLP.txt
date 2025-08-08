@@ -1,55 +1,54 @@
-Project Initialization Log – Text Summarization NLP Industrial Code
+Project Initialization Log – Text Summarization NLP Industrial Code  
 ===================================================================
 
 Date: 08 August 2025  
 Author: Raj Rohan Sinha
 
-1. GitHub Repository Setup
---------------------------
+1. GitHub Repository Setup  
+--------------------------  
 - Created a new repository on GitHub:  
   Name: Text-summarization-NLP-Industrial-code
 
-- Included default files during creation:
-  - .gitignore (Python template)
+- Included default files during creation:  
+  - .gitignore (Python template)  
   - README.md (basic project description)
 
 - Repository URL:  
   https://github.com/rajrohansinha/Text-summarization-NLP-Industrial-code.git
 
-2. Local Clone
---------------
-- Opened terminal in desired folder location.
-- Ran the following command to clone the repository:
+2. Local Clone  
+--------------  
+- Opened terminal in desired folder location.  
+- Ran the following command to clone the repository:  
   git clone https://github.com/rajrohansinha/Text-summarization-NLP-Industrial-code.git
 
-- Verified that the folder 'Text-summarization-NLP-Industrial-code' was created locally.
-
-- Opened the project in VS Code:
+- Verified that the folder 'Text-summarization-NLP-Industrial-code' was created locally.  
+- Opened the project in VS Code using:  
   code .
 
-3. Project Structure Initialization
------------------------------------
-- Created and executed `template.py` to scaffold the project.
+3. Project Structure Initialization  
+-----------------------------------  
+- Created and executed template.py to scaffold the project structure.
 
-- The script generated the following structure:
-  - src/textSummarizer/
-    - components/
-    - utils/
-    - config/
-    - pipeline/
-    - entity/
-    - constants/
-  - config.yaml
-  - params.yaml
-  - main.py
-  - app.py
-  - Dockerfile
-  - requirements.txt
-  - setup.py
-  - research/trials.ipynb
+- The script generated the following layout:  
+  src/textSummarizer/  
+    ├── components/  
+    ├── utils/  
+    ├── config/  
+    ├── pipeline/  
+    ├── entity/  
+    └── constants/  
+  config.yaml  
+  params.yaml  
+  main.py  
+  app.py  
+  Dockerfile  
+  requirements.txt  
+  setup.py  
+  research/trials.ipynb
 
-4. Output Logs from template.py
--------------------------------
+4. Output Logs from template.py  
+-------------------------------  
 [2025-08-08 06:10:12]: Creating directory: src/textSummarizer for the file __init__.py  
 [2025-08-08 06:10:12]: Creating empty file: src/textSummarizer/__init__.py  
 [2025-08-08 06:10:12]: Creating directory: src/textSummarizer/components for the file __init__.py  
@@ -57,4 +56,31 @@ Author: Raj Rohan Sinha
 ...  
 [2025-08-08 06:10:12]: Creating empty file: research/trials.ipynb
 
-Status: ✅ Project skeleton successfully initialized.
+5. Conda Environment Setup  
+--------------------------  
+- Opened Anaconda Prompt and navigated to the project folder.  
+- Created a new environment with Python 3.8:  
+  conda create -p Textsummarization_NLP python==3.8 -y  
+- Activated the environment:  
+  conda activate Textsummarization_NLP\
+
+6. setup.py Creation  
+--------------------  
+- Created setup.py to define package metadata and enable editable installation.  
+- Added GitHub details for author and repository:  
+  AUTHOR_USER_NAME = "rajrohansinha"  
+  REPO_NAME = "Text-summarization-NLP-Industrial-code"  
+  SRC_REPO = "textSummarizer"  
+  AUTHOR_EMAIL = "r.rohan921998@gmail.com"
+
+- Verified setup.py includes:  
+  - README.md for long description  
+  - src/ as the package directory  
+  - GitHub URL and issue tracker
+
+7. Requirements Installation  
+----------------------------  
+- Created and refined requirements.txt to include all necessary packages.  
+- Resolved version conflicts by upgrading FastAPI to >=0.110.0 to support Pydantic >=2.7.4.  
+- Installed dependencies using:  
+  pip install -r requirements.txt
