@@ -1,0 +1,60 @@
+Project Initialization Log – Text Summarization NLP Industrial Code
+===================================================================
+
+Date: 08 August 2025  
+Author: Raj Rohan Sinha
+
+1. GitHub Repository Setup
+--------------------------
+- Created a new repository on GitHub:  
+  Name: Text-summarization-NLP-Industrial-code
+
+- Included default files during creation:
+  - .gitignore (Python template)
+  - README.md (basic project description)
+
+- Repository URL:  
+  https://github.com/rajrohansinha/Text-summarization-NLP-Industrial-code.git
+
+2. Local Clone
+--------------
+- Opened terminal in desired folder location.
+- Ran the following command to clone the repository:
+  git clone https://github.com/rajrohansinha/Text-summarization-NLP-Industrial-code.git
+
+- Verified that the folder 'Text-summarization-NLP-Industrial-code' was created locally.
+
+- Opened the project in VS Code:
+  code .
+
+3. Project Structure Initialization
+-----------------------------------
+- Created and executed `template.py` to scaffold the project.
+
+- The script generated the following structure:
+  - src/textSummarizer/
+    - components/
+    - utils/
+    - config/
+    - pipeline/
+    - entity/
+    - constants/
+  - config.yaml
+  - params.yaml
+  - main.py
+  - app.py
+  - Dockerfile
+  - requirements.txt
+  - setup.py
+  - research/trials.ipynb
+
+4. Output Logs from template.py
+-------------------------------
+[2025-08-08 06:10:12]: Creating directory: src/textSummarizer for the file __init__.py  
+[2025-08-08 06:10:12]: Creating empty file: src/textSummarizer/__init__.py  
+[2025-08-08 06:10:12]: Creating directory: src/textSummarizer/components for the file __init__.py  
+[2025-08-08 06:10:12]: Creating empty file: src/textSummarizer/components/__init__.py  
+...  
+[2025-08-08 06:10:12]: Creating empty file: research/trials.ipynb
+
+Status: ✅ Project skeleton successfully initialized.
